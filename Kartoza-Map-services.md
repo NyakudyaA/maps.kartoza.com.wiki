@@ -77,13 +77,13 @@ Based on each individual project we should consider the above issues and other e
 
 ## Which data layers are available.
 
-GeoServer is accessible from http://maps.kartoza.com/geoserver/ and performing get capabilities should provide you with a list of all resources available: http://maps.kartoza.com/geoserver/wms?service=wms&version=1.1.1&request=GetCapabilities
+GeoServer is accessible from [Kartoza geoserver](http://maps.kartoza.com/geoserver/) and performing get capabilities should provide you with a list of all resources available: [Geoserver capabilities](http://maps.kartoza.com/geoserver/wms?service=wms&version=1.1.1&request=GetCapabilities)
 
-QGIS Server is accessible from http://maps.kartoza.com/web and performing get capabilities on each project should provide you with the list of resources available.
+QGIS Server is accessible from [Kartoza qgis server](http://maps.kartoza.com/web) and performing get capabilities on each project should provide you with the list of resources available.
 
-All public layers are available from the kartoza project the following request http://maps.kartoza.com/web?map=/web/kartoza/kartoza.qgs&service=WMS&request=GetCapabilities
+All public layers are available from the kartoza project the following request [kartoza qgis capabilities](http://maps.kartoza.com/web?map=/web/kartoza/kartoza.qgs&service=WMS&request=GetCapabilities)
 
-Sometime available layers are not available in the project but are still available in the database we need a way to identify if the layer exist in the database.
+Sometimes available layers are not available in the project but are still available in the database we need a way to identify if the layer exists in the database.
 
 
 
