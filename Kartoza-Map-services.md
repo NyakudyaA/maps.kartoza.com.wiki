@@ -1,8 +1,8 @@
 # Introduction
 Kartoza is one of the leading giants in the provision of GIS Services in Africa and the world. Most of our work is centred on spatial data and we thrive by outsourcing open source data from public institutions and private companies. We sometimes encounter challenges in sourcing this data on demand due to :
    *  Public servers crashing and no immediate backups for data services when we need it.
-   * Internet connectivity issues from the service providers.
-   * Data quality is sometimes poor and does not meet our standards.
+   *  Internet connectivity issues from the service providers.
+   *  Data quality is sometimes poor and does not meet our standards.
 The list above is not exhaustive but it's an indication of the challenges we encounter when outsourcing data.
 
 ## Plan of action
@@ -44,6 +44,9 @@ Example of schemas populated in the database.
 * sanbi
 * sg
 * statssa
+
+### Raster data
+All raster data will be shared through btsync and in their particular project. For instance, public layers will be in the kartoza folder and Swellendam will be in it's own folder.
 
 ### Access to the database
 Currently, Tim, Gavin and Admire have access to the database and read-write keys for Btsync.
